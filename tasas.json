@@ -1,13 +1,13 @@
 {
-  "usd": 940.7704,
-  "eur": 1006.78425896,
-  "usd_bs": "940,77",
-  "eur_bs": "1.006,78",
-  "usd_exacta": "940,77040000",
-  "eur_exacta": "1.006,78425896",
-  "fecha_valor": "2026-12-18",
-  "fecha_valor_texto": "Viernes, 18 Diciembre 2026",
+  "usd": 947.4028,
+  "eur": 1011.44722928,
+  "usd_bs": "947,40",
+  "eur_bs": "1.011,45",
+  "usd_exacta": "947,40280000",
+  "eur_exacta": "1.011,44722928",
+  "fecha_valor": "2026-12-21",
+  "fecha_valor_texto": "Lunes, 21 Diciembre 2026",
   "fuente": "https://www.bcv.org.ve/glosario/cambio-oficial",
-  "obtenido_en": "2026-12-18T15:38:54-04:00",
-  "actualizado_texto": "18/12/2026 15:38:54"
+  "obtenido_en": "2026-12-18T19:31:19-04:00",
+  "actualizado_texto": "18/12/2026 19:31:19"
 }
